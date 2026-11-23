@@ -19,3 +19,4 @@ screenwriter_studio.db-wal
 
 # macOS
 .DS_Store
+venv-old/
